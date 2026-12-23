@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ismypchacked - Is your PC secretly mining crypto for someone else?</title>
+<meta name="description" content="Free, open-source check for hidden crypto miners, info-stealers and loaders on Windows PCs. Use an AI agent, a read-only scanner, or a 5-minute manual checklist. Nothing leaves your PC.">
+<meta name="theme-color" content="#4a35e0">
+<link rel="canonical" href="https://ismypchacked.com/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ismypchacked">
+<meta property="og:title" content="Is your PC quietly working for someone else?">
+<meta property="og:description" content="Hidden miners and stealers ride in on cracked software and blind your antivirus. Check your Windows PC in minutes - free, open source, nothing uploaded.">
+<meta property="og:url" content="https://ismypchacked.com/">
+<meta property="og:image" content="https://ismypchacked.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@saintdannyyy">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"ismypchacked","url":"https://ismypchacked.com/","applicationCategory":"SecurityApplication","operatingSystem":"Windows 10, Windows 11","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free tools to check a Windows PC for hidden crypto miners, info-stealers and loaders: an AI agent prompt, a read-only scanner with an in-browser report analyzer, and a manual checklist.","creator":{"@type":"Person","name":"saintdannyyy"}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400..700&family=Google+Sans+Code:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,500,0..1,0&icon_names=arrow_forward,arrow_upward,auto_awesome,battery_alert,block,bolt,bug_report,chat,check,check_circle,checklist,close,code,content_copy,dark_mode,delete,description,device_thermostat,download,error,expand_less,expand_more,filter_list,fingerprint,flag,folder_open,gpp_bad,gpp_good,gpp_maybe,groups,hard_drive,health_and_safety,help,history,info,key,light_mode,lightbulb,link,lock,memory,mode_fan,monitoring,open_in_new,password,play_circle,policy,psychology,restart_alt,schedule,screenshot_monitor,search,shield,smart_toy,speed,sync,task_alt,terminal,travel_explore,tune,update,upload_file,verified,verified_user,visibility_off,warning,wifi_off&display=block">
+<link rel="stylesheet" href="assets/styles.css">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('impch-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="sr" href="#main">Skip to content</a>
+
+<header class="appbar" id="appbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="ismypchacked home">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 41 9.5v13c0 11-7.3 19.7-17 22.5C14.3 42.2 7 33.5 7 22.5v-13Z" fill="var(--primary)"/><circle cx="22.5" cy="22" r="7" fill="none" stroke="var(--on-primary)" stroke-width="3.4"/><path d="m27.6 27.2 5.6 5.6" stroke="var(--on-primary)" stroke-width="3.6" stroke-linecap="round"/></svg>
+      <span>ismypc<b>hacked</b></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#quiz">Check</a>
+      <a href="#how">How it works</a>
+      <a href="#tools">Tools</a>
+      <a href="#report">Your report</a>
+      <a href="#case">Real case</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="bar-actions">
+      <button class="iconbtn" id="themeBtn" type="button" aria-label="Switch light or dark theme"><span class="icon" id="themeIcon">dark_mode</span></button>
+      <a class="btn tonal sm" data-link="whatsapp" href="#community"><span class="icon">groups</span>Join the community</a>
+      <a class="btn sm" href="#quiz">Check my PC</a>
+    </div>
+  </div>
+  <nav class="subnav" aria-label="Sections (mobile)">
+    <a href="#quiz">Check</a><a href="#how">How it works</a><a href="#tools">Tools</a><a href="#report">Your report</a><a href="#builder">Prompts</a><a href="#lookup">IOC lookup</a><a href="#case">Real case</a><a href="#infected">Cleanup</a><a href="#faq">FAQ</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="pill"><span class="icon fill">verified</span>Free &middot; Open source &middot; Nothing leaves your PC</span>
+      <h1>Is your PC quietly working for someone else?</h1>
+      <p class="lede">Hidden crypto miners and password stealers ride in on cracked software and blind your antivirus. Check your Windows PC in minutes: with an AI agent, a read-only scanner, or by hand.</p>
+      <div class="hero-cta">
+        <a class="btn lg" href="#quiz"><span class="icon">search</span>Start free check</a>
+        <a class="btn lg tonal" href="#case"><span class="icon">play_circle</span>Watch the story</a>
+      </div>
+      <ul class="trust">
+        <li><span class="icon">check_circle</span>Read-only scanner</li>
+        <li><span class="icon">check_circle</span>No uploads, no tracking</li>
+        <li><span class="icon">check_circle</span>MIT licensed</li>
+        <li><span class="icon">check_circle</span>Built from a real infection</li>
+      </ul>
+    </div>
+    <div class="stage" aria-label="Illustration: Task Manager showing cmd.exe using 2.4 GB of memory and 70% of a CPU core">
+      <svg class="blob" viewBox="0 0 400 400" aria-hidden="true"><path class="blob-ring" id="blobRing"/><path class="blob-main" id="blob"/></svg>
+      <div class="tm" aria-hidden="true">
+        <div class="tm-head"><span class="icon">monitoring</span>Task Manager &middot; Details<span class="dots"><i></i><i></i><i></i></span></div>
+        <div class="tm-row th"><span>Name</span><span>CPU</span><span>Memory</span></div>
+        <div class="tm-row"><span>chrome.exe</span><span>3%</span><span>412 MB</span></div>
+        <div class="tm-row bad"><span>cmd.exe</span><span id="tmCpu">68%</span><span>2,431 MB</span></div>
+        <div class="tm-row"><span>explorer.exe</span><span>1%</span><span>96 MB</span></div>
+        <div class="tm-row"><span>svchost.exe</span><span>0%</span><span>24 MB</span></div>
+        <div class="tm-foot">
+          <svg class="gauge" viewBox="0 0 64 64"><circle class="track" cx="32" cy="32" r="26"/><circle class="val" id="gauge" cx="32" cy="32" r="26" stroke-dasharray="163.4" stroke-dashoffset="163.4"/></svg>
+          <div><b>cmd.exe using 2.4 GB?</b><span class="muted small">A real one uses ~5 MB. This was a hidden Monero miner.</span></div>
+        </div>
+        <span class="floating-chip fc1"><span class="icon fill">warning</span>Hidden task: "Windows Service Task"</span>
+        <span class="floating-chip fc3"><span class="icon fill">link</span>pool: backend-beta.com:85</span>
+        <span class="floating-chip fc2"><span class="icon fill">visibility_off</span>Defender exclusion: cmd.exe</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SYMPTOMS ============ -->
+<section class="band" id="signs">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker"><span class="icon">help</span>Sound familiar?</span>
+      <h2>Six signs something else is using your PC</h2>
+      <p class="lede">One sign proves nothing. Two or more, plus cracked software, is worth a check.</p>
+    </div>
+    <div class="grid g3 signs">
+      <article class="card sign reveal"><div class="viz"><div class="meter-row"><span>CPU</span><div class="meter"><i style="--w:68%"></i></div><b class="hot">68%</b></div><small>No apps open</small></div><h3>Slow and hot when idle</h3><p>Miners work hardest when you're not looking.</p></article>
+      <article class="card sign reveal"><div class="viz"><div class="proc"><code>cmd.exe</code><b class="hot">2,431 MB</b></div><div class="proc dim"><code>chrome.exe</code><b>412 MB</b></div></div><h3>A Windows program hogging RAM</h3><p>A real cmd.exe uses about 5 MB.</p></article>
+      <article class="card sign reveal"><div class="viz center"><span class="icon fan">mode_fan</span><b class="big">4,800 rpm</b></div><h3>Fans roaring for no reason</h3><p>Even with nothing open, and battery that dies fast.</p></article>
+      <article class="card sign reveal"><div class="viz center"><span class="icon fill ok">verified_user</span><div><b>0 threats found</b><small class="hot">cmd.exe excluded</small></div></div><h3>Defender never finds anything</h3><p>Malware tells Defender to skip it.</p></article>
+      <article class="card sign reveal"><div class="viz"><div class="disk"><i style="--w:96%"></i></div><div class="meter-row tight"><span>C:</span><b class="hot">4.8 GB free</b><span class="muted">of 237 GB</span></div></div><h3>Storage vanishing</h3><p>Some loaders pad files to hundreds of MB.</p></article>
+      <article class="card sign reveal"><div class="viz center"><span class="file"><span class="icon">warning</span>Photoshop_2024_crack.exe</span></div><h3>You've installed cracked software</h3><p>The #1 way miners and stealers get in.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUIZ ============ -->
+<section id="quiz">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker"><span class="icon">speed</span>60-second risk check</span>
+      <h2>How likely is it?</h2>
+      <p class="lede">Answer honestly. Nothing is saved or sent anywhere. You'll get a risk level and the best way to check your PC.</p>
+    </div>
+    <div class="quiz">
+      <ol class="q-list" id="qList"></ol>
+      <aside class="result" id="qResult" aria-live="polite">
+        <span class="small" style="font-weight:650">Your risk level</span>
+        <div class="score" id="qScore">&ndash;</div>
+        <div class="meter"><i id="qMeter"></i></div>
+        <p id="qText">Answer the questions to see your result.</p>
+        <a class="btn" id="qGo" href="#tools"><span class="icon">arrow_forward</span><span id="qGoText">Choose a check</span></a>
+        <button class="btn text sm" id="qReset" type="button" style="justify-self:start;--fg:currentColor"><span class="icon">restart_alt</span>Start over</button>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW ============ -->
+<section class="band" id="how">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="kicker">How it works</span>
+      <h2>Scan. Understand. Fix safely.</h2>
+    </div>
+    <div class="scenes">
+      <figure class="scene reveal" aria-label="Step 1: a magnifying glass scans the PC and highlights cmd.exe">
+        <svg viewBox="0 0 320 200" role="img" aria-hidden="true">
+          <rect class="sc-screen" x="60" y="18" width="200" height="130" rx="10"/>
+          <path class="sc-base" d="M40 150h240l-14 14H54z"/>
+          <rect class="sc-dim" x="76" y="32" width="60" height="6" rx="3"/>
+          <rect class="sc-row" x="76" y="48" width="168" height="18" rx="5"/>
+          <rect class="sc-row hit" x="76" y="72" width="168" height="18" rx="5"/>
+          <text class="sc-hit-label" x="84" y="85">cmd.exe</text><text class="sc-hit-label" x="236" y="85" text-anchor="end">2.4 GB</text>
+          <rect class="sc-row" x="76" y="96" width="168" height="18" rx="5"/>
+          <rect class="sc-row" x="76" y="120" width="168" height="18" rx="5"/>
+          <g class="sc-lens"><circle cx="0" cy="0" r="22"/><path d="M16 16l18 18"/></g>
+        </svg>
+        <figcaption><b><i>1</i>Scan</b><span>Read-only. About a minute.</span></figcaption>
+      </figure>
+      <figure class="scene reveal" aria-label="Step 2: findings drop into a report and a verdict appears">
+        <svg viewBox="0 0 320 200" role="img" aria-hidden="true">
+          <rect class="sc-screen" x="92" y="12" width="136" height="176" rx="12"/>
+          <g class="sc-badge"><circle cx="160" cy="50" r="20"/><path d="M152 42l16 16M168 42l-16 16"/></g>
+          <g class="sc-item i1"><circle class="d red" cx="112" cy="96" r="6"/><rect class="sc-row" x="124" y="90" width="88" height="12" rx="4"/></g>
+          <g class="sc-item i2"><circle class="d yellow" cx="112" cy="124" r="6"/><rect class="sc-row" x="124" y="118" width="72" height="12" rx="4"/></g>
+          <g class="sc-item i3"><circle class="d green" cx="112" cy="152" r="6"/><rect class="sc-row" x="124" y="146" width="80" height="12" rx="4"/></g>
+        </svg>
+        <figcaption><b><i>2</i>Understand</b><span>Green, yellow or red, with the evidence.</span></figcaption>
+      </figure>
+      <figure class="scene reveal" aria-label="Step 3: the bad items move into quarantine and a shield appears">
+        <svg viewBox="0 0 320 200" role="img" aria-hidden="true">
+          <g class="sc-out o1"><rect class="sc-pill red" x="36" y="52" width="120" height="24" rx="12"/></g>
+          <rect class="sc-pill green" x="36" y="88" width="120" height="24" rx="12"/>
+          <g class="sc-out o2"><rect class="sc-pill red" x="36" y="124" width="120" height="24" rx="12"/></g>
+          <path class="sc-box" d="M196 112v44a8 8 0 0 0 8 8h72a8 8 0 0 0 8-8v-44"/>
+          <path class="sc-box lid" d="M190 112h100"/>
+          <text class="sc-box-label" x="240" y="146" text-anchor="middle">quarantine</text>
+          <g class="sc-shield"><path d="M240 22l28 10v20c0 18-12 30-28 36-16-6-28-18-28-36V32z"/><path class="tick" d="M228 54l8 8 16-16"/></g>
+        </svg>
+        <figcaption><b><i>3</i>Fix safely</b><span>One step at a time, only with your yes.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TOOLS ============ -->
+<section id="tools">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker"><span class="icon">shield</span>Choose your check</span>
+      <h2>Three ways to check your PC</h2>
+      <p class="lede">All three look for the same things: injected Windows programs, sneaky startup tasks, Defender blind spots, fake files and known malware fingerprints.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Choose how to check">
+      <button role="tab" id="tab-agent" aria-controls="p-agent" aria-selected="true"><span class="icon">smart_toy</span>Agent mode</button>
+      <button role="tab" id="tab-scan" aria-controls="p-scan" aria-selected="false" tabindex="-1"><span class="icon">terminal</span>Scanner</button>
+      <button role="tab" id="tab-manual" aria-controls="p-manual" aria-selected="false" tabindex="-1"><span class="icon">checklist</span>Manual check</button>
+    </div>
+
+    <!-- Agent mode -->
+    <div class="panel" role="tabpanel" id="p-agent" aria-labelledby="tab-agent">
+      <div class="split">
+        <div>
+          <div class="need"><span class="icon">info</span><p><b>You need:</b> Claude's desktop app (the <b>Code</b> tab) or Claude Code in a terminal, on the Windows PC you want to check. A normal AI chat can't see your PC; use the <a href="#builder">guided chat prompt</a> instead.</p></div>
+          <ol class="vsteps">
+            <li><div><h4>Open a new session</h4><p>In the Claude desktop app, open the Code tab and start a new session. Or run <code>claude</code> in PowerShell.</p></div></li>
+            <li><div><h4>Paste the prompt and send it</h4><p>Claude runs read-only checks and explains what it finds as it goes. Allow 10 to 25 minutes on a busy PC.</p></div></li>
+            <li><div><h4>Approve admin prompts carefully</h4><p>Only click Yes on a Windows UAC prompt when Claude has just told you what it's for (usually checking Defender exclusions).</p></div></li>
+            <li><div><h4>Choose what to fix</h4><p>Claude stops with a verdict and a cleanup plan. You approve each step, one at a time.</p></div></li>
+          </ol>
+          <div class="dodont">
+            <div class="do"><h4><span class="icon">check</span>This prompt makes Claude</h4><ul><li>Investigate read-only first</li><li>Check signatures, hashes and file headers</li><li>Explain every finding with evidence</li><li>Wait for your yes before any change</li></ul></div>
+            <div class="dont"><h4><span class="icon">block</span>And never</h4><ul><li>Run or open suspicious files</li><li>Upload your files anywhere</li><li>Disable Defender, firewall or UAC</li><li>Delete anything without asking</li></ul></div>
+          </div>
+        </div>
+        <div>
+          <div class="field" style="margin-bottom:12px"><span>Depth</span>
+            <div class="chips" id="agentMode">
+              <button class="chip" type="button" data-v="deep" aria-pressed="true"><span class="icon">travel_explore</span>Deep (recommended)</button>
+              <button class="chip" type="button" data-v="quick" aria-pressed="false"><span class="icon">bolt</span>Quick (5-10 min)</button>
+            </div>
+          </div>
+          <div class="codebox" id="agentBox">
+            <div class="codebox-head"><span class="t"><span class="icon">smart_toy</span>Claude Code prompt</span>
+              <button class="btn text sm" type="button" data-expand="agentBox"><span class="icon">expand_more</span>Expand</button>
+              <button class="btn sm" type="button" data-copy="agentPrompt"><span class="icon">content_copy</span>Copy</button>
+            </div>
+            <pre id="agentPrompt"></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scanner -->
+    <div class="panel" role="tabpanel" id="p-scan" aria-labelledby="tab-scan" hidden>
+      <div class="split">
+        <div>
+          <div class="need"><span class="icon">info</span><p><b>You need:</b> Windows 10 or 11. That's it. The scanner is one PowerShell file you can read top to bottom. It takes about a minute.</p></div>
+          <ol class="vsteps">
+            <li><div><h4>Download the scanner</h4><p><a class="btn sm" href="scan/scan.ps1" download="scan.ps1"><span class="icon">download</span>Download scan.ps1</a></p><p>Save it to your Downloads folder.</p></div></li>
+            <li><div><h4>Check it's the real file</h4><p>In PowerShell, in your Downloads folder:</p><div class="cmd"><code id="cmdHash">Get-FileHash .\scan.ps1</code><button class="iconbtn" type="button" data-copy="cmdHash" aria-label="Copy command"><span class="icon">content_copy</span></button></div><p>The Hash must match:</p><p class="hash" id="sha">loading...</p><p class="small" id="shaCheck"></p></div></li>
+            <li><div><h4>Read it</h4><p>Open "View the full source" on the right, or open the file in Notepad. Look for anything that deletes, downloads or uploads: there isn't any.</p></div></li>
+            <li><div><h4>Run it</h4><p>Open PowerShell in your Downloads folder and run:</p><div class="cmd"><code id="cmdRun">powershell -ExecutionPolicy Bypass -File .\scan.ps1</code><button class="iconbtn" type="button" data-copy="cmdRun" aria-label="Copy command"><span class="icon">content_copy</span></button></div><p>Optional: run it from <b>Terminal (Admin)</b> to also check Defender exclusions, the #1 trick miners use.</p></div></li>
+            <li><div><h4>Read your verdict</h4><p>Your report opens by itself when the scan finishes. It's saved on your Desktop as <code>ismypchacked-report.html</code>, made on your PC and never uploaded. <a href="#report">See an example</a>.</p></div></li>
+          </ol>
+          <div class="callout"><span class="icon">warning</span><p><b>Why no one-line install?</b> Commands like <code>irm site | iex</code> run whatever a website sends, sight unseen. That's exactly how a lot of this malware spreads. Download, read, then run.</p></div>
+        </div>
+        <div>
+          <div class="card" style="margin-bottom:14px">
+            <h3 style="margin-top:0">What the scanner checks</h3>
+            <ul class="alt-list" id="scanChecks"></ul>
+          </div>
+          <div class="codebox" id="srcBox">
+            <div class="codebox-head"><span class="t"><span class="icon">code</span>View the full source &middot; scan.ps1</span>
+              <button class="btn text sm" type="button" data-expand="srcBox"><span class="icon">expand_more</span>Expand</button>
+              <button class="btn sm tonal" type="button" data-copy="srcCode"><span class="icon">content_copy</span>Copy</button>
+            </div>
+            <pre class="nums" id="srcCode">Loading scan.ps1...</pre>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Manual -->
+    <div class="panel" role="tabpanel" id="p-manual" aria-labelledby="tab-manual" hidden>
+      <div class="split">
+        <div>
+          <div class="need"><span class="icon">info</span><p><b>You need:</b> 5 to 10 minutes and the tools already built into Windows. Tick each step as you go, and flag anything that looks like the "suspicious" example. Your progress is saved in this browser only.</p></div>
+          <div class="checklist-result card" id="manualResult"><h3 style="margin-top:0">Your result</h3><p id="manualText">Work through the steps. Your result appears here.</p></div>
+        </div>
+        <div>
+          <div class="progress"><div class="bar"><i id="manualBar"></i></div><b id="manualCount">0 / 8</b></div>
+          <ul class="check" id="manualList"></ul>
+          <button class="btn text sm" type="button" id="manualReset" style="margin-top:10px"><span class="icon">restart_alt</span>Reset checklist</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ YOUR REPORT (preview only) ============ -->
+<section class="band" id="report">
+  <div class="wrap rp">
+    <div class="sec-head reveal">
+      <span class="kicker">Your report</span>
+      <h2>Your results open on your PC, not here</h2>
+      <p class="lede">When the scan finishes, a report opens in your browser straight from your Desktop. It works offline, has no scripts, and never touches this site.</p>
+      <ul class="rp-points">
+        <li><span class="icon">wifi_off</span><span><b>Offline</b> Made and opened on your PC</span></li>
+        <li><span class="icon">lock</span><span><b>Masked</b> No username, PC name or email</span></li>
+        <li><span class="icon">psychology</span><span><b>Second opinion</b> A ready-to-copy box for the AI you trust</span></li>
+      </ul>
+    </div>
+    <figure class="rp-shot reveal" aria-label="Example of the report the scanner creates">
+      <div class="rp-chrome"><i></i><i></i><i></i><span>ismypchacked-report.html &middot; on your Desktop</span><em>Example</em></div>
+      <div class="rp-body">
+        <div class="rp-verdict"><b>&times;</b><div><strong>Likely infected</strong><span>Something matches how miners and loaders behave.</span></div></div>
+        <div class="rp-stats"><div><span>Red</span><b class="r">3</b></div><div><span>Yellow</span><b class="y">2</b></div><div><span>Passed</span><b class="g">9</b></div><div><span>RAM used</span><b>93%</b></div></div>
+        <div class="rp-f red"><span>red</span><b>Windows program cmd.exe is using 2,431 MB</b></div>
+        <div class="rp-f red"><span>red</span><b>Hidden task "Windows Service Task" runs from AppData</b><em>Known malware</em></div>
+        <div class="rp-f red"><span>red</span><b>Defender ignores cmd.exe</b></div>
+        <div class="rp-f yellow"><span>yellow</span><b>5 download-and-run PowerShell commands</b></div>
+        <div class="rp-copy"><span class="icon">content_copy</span>Ask an AI to explain this report</div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ PROMPT BUILDER ============ -->
+<section id="builder">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker"><span class="icon">auto_awesome</span>Prompt builder</span>
+      <h2>A prompt for whichever AI you use</h2>
+      <p class="lede">Claude Code can investigate on its own. Chat AIs can't see your PC, so their prompt turns them into a guide: one safe, read-only command at a time.</p>
+    </div>
+    <div class="builder">
+      <div class="card">
+        <div class="field"><span>Your AI</span>
+          <div class="chips" id="bTool">
+            <button class="chip" type="button" data-v="claude-code" aria-pressed="true"><span class="icon">terminal</span>Claude Code</button>
+            <button class="chip" type="button" data-v="claude" aria-pressed="false"><span class="icon">chat</span>Claude chat</button>
+            <button class="chip" type="button" data-v="chatgpt" aria-pressed="false"><span class="icon">chat</span>ChatGPT</button>
+            <button class="chip" type="button" data-v="gemini" aria-pressed="false"><span class="icon">chat</span>Gemini</button>
+          </div>
+        </div>
+        <div class="field"><span>Depth</span>
+          <div class="chips" id="bMode">
+            <button class="chip" type="button" data-v="deep" aria-pressed="true">Deep</button>
+            <button class="chip" type="button" data-v="quick" aria-pressed="false">Quick</button>
+          </div>
+        </div>
+        <div class="field"><span>Focus</span>
+          <div class="chips" id="bFocus">
+            <button class="chip" type="button" data-v="all" aria-pressed="true">Everything</button>
+            <button class="chip" type="button" data-v="miners" aria-pressed="false">Miners</button>
+            <button class="chip" type="button" data-v="stealers" aria-pressed="false">Stealers</button>
+            <button class="chip" type="button" data-v="performance" aria-pressed="false">Performance</button>
+          </div>
+        </div>
+        <label class="switch"><input type="checkbox" id="bReport" disabled> I already have a scanner report to explain</label>
+        <p class="small muted" id="bHint" style="margin-top:14px">Claude Code runs the checks itself, so no report is needed.</p>
+      </div>
+      <div class="codebox" id="builderBox">
+        <div class="codebox-head"><span class="t"><span class="icon">auto_awesome</span><span id="bTitle">Claude Code prompt</span></span>
+          <button class="btn text sm" type="button" data-expand="builderBox"><span class="icon">expand_more</span>Expand</button>
+          <button class="btn sm" type="button" data-copy="bOut"><span class="icon">content_copy</span>Copy</button>
+        </div>
+        <pre id="bOut"></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IOC LOOKUP ============ -->
+<section class="band" id="lookup">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker"><span class="icon">fingerprint</span>IOC lookup</span>
+      <h2>Seen something odd? Look it up</h2>
+      <p class="lede">Paste a file hash, file name, folder path, scheduled-task name, domain or IP. It's matched against known indicators from confirmed cases, right in your browser.</p>
+    </div>
+    <div class="textfield"><span class="icon">search</span><label class="sr" for="iocIn">Search indicators</label><input id="iocIn" type="search" placeholder="e.g. DTSWizard, 31.7.60.154, WindowsCodecs.dll" autocomplete="off" spellcheck="false"><button class="iconbtn" type="button" id="iocClear" aria-label="Clear search"><span class="icon">close</span></button></div>
+    <div class="ioc-results" id="iocOut" aria-live="polite"></div>
+    <div class="table-wrap"><table class="stack" id="iocTable"><thead><tr><th>Type</th><th>Indicator</th><th>Family</th><th>What it is</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ============ REAL CASE ============ -->
+<section class="band-dark" id="case">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker"><span class="icon">history</span>The real case</span>
+      <h2>My PC mined crypto for a stranger for two years</h2>
+      <p class="lede">Everything on this site comes from one real infection, removed in December 2026.</p>
+    </div>
+    <div class="case-grid">
+      <div>
+        <ol class="timeline">
+          <li class="red"><time>Sep 2024</time><h4>A cracked Adobe installer</h4><p>It worked. It also dropped a miner and told Defender to look away.</p></li>
+          <li><time>2024 - 2026</time><h4>Two years of "my laptop is just old"</h4><p>Hot, loud, slow. RAM always full.</p></li>
+          <li class="red"><time>Sep 2026</time><h4>A second loader slips in</h4><p>A signed Everything.exe with a fake DLL beside it.</p></li>
+          <li><time>Dec 2026</time><h4>The investigation</h4><p>cmd.exe at 2.4 GB. A real one uses 5 MB.</p></li>
+          <li class="green"><time>Dec 2026</time><h4>Found, wiped, verified</h4><p>Wiped, blocked, Defender back in control.</p></li>
+        </ol>
+        <div class="video" id="videoSlot"><div><span class="icon" style="font-size:48px">play_circle</span><p style="margin:8px 0 0">The full story on video, coming soon.<br>Follow <b>@saintdannyyy</b>.</p></div></div>
+      </div>
+      <div>
+        <h3 style="margin-bottom:6px">Before and after the cleanup</h3>
+        <div class="ba2 reveal">
+          <div class="m"><span>Memory in use</span><div class="bars"><i class="before" style="--w:100%"><em>21 GB</em></i><i class="after" style="--w:26%"><em>5.5 GB</em></i></div></div>
+          <div class="m"><span>Free disk space</span><div class="bars"><i class="before" style="--w:6%"><em>4.8 GB</em></i><i class="after" style="--w:100%"><em>~80 GB</em></i></div></div>
+          <div class="m"><span>Mining traffic</span><div class="bars"><i class="before" style="--w:100%"><em>24/7</em></i><i class="after zero" style="--w:0%"><em>Blocked</em></i></div></div>
+          <p class="legend"><i class="before"></i>Before <i class="after"></i>After</p>
+        </div>
+        <h3 style="margin-bottom:6px">How the attack worked</h3>
+        <div class="chain reveal">
+          <h4>Chain 1: the miner</h4>
+          <div class="flow"><div class="node bad"><b>Cracked installer</b><small>Adobe, Sep 2024</small></div><span class="arrow icon">arrow_forward</span><div class="node"><b>Hidden task</b><small>"Windows Service Task"</small></div><span class="arrow icon">arrow_forward</span><div class="node"><b>WindowsService.exe</b><small>%LOCALAPPDATA%\Updates</small></div><span class="arrow icon">arrow_forward</span><div class="node bad"><b>XMRig inside cmd.exe</b><small>process hollowing</small></div><span class="arrow icon">arrow_forward</span><div class="node"><b>Mining pool</b><small>backend-beta.com:85</small></div></div>
+          <h4>Chain 2: the loader</h4>
+          <div class="flow"><div class="node"><b>Task "DTSWizard"</b><small>C:\ProgramData\stermc</small></div><span class="arrow icon">arrow_forward</span><div class="node"><b>ISDbg.exe</b><small>genuine &amp; signed</small></div><span class="arrow icon">arrow_forward</span><div class="node bad"><b>Fake MSIMG32.dll</b><small>3 KB sideload</small></div><span class="arrow icon">arrow_forward</span><div class="node bad"><b>ISUIServices.dll</b><small>padded to 706 MB</small></div><span class="arrow icon">arrow_forward</span><div class="node"><b>foretoken.xlsx + keystone.tif</b><small>encrypted, not real files</small></div></div>
+          <h4>Chain 3: the Everything sideload</h4>
+          <div class="flow"><div class="node"><b>Startup entry</b><small>"Everything -startup"</small></div><span class="arrow icon">arrow_forward</span><div class="node"><b>Everything.exe</b><small>genuine &amp; signed</small></div><span class="arrow icon">arrow_forward</span><div class="node bad"><b>Fake WindowsCodecs.dll</b><small>36 KB, can download files</small></div><span class="arrow icon">arrow_forward</span><div class="node"><b>data.dat</b><small>357 KB, encrypted</small></div></div>
+          <h4>Blinding the antivirus</h4>
+          <div class="flow"><div class="node bad"><b>Defender exclusions</b><small>cmd.exe (process + path) and both malware folders</small></div></div>
+        </div>
+        <p class="muted small" style="margin-top:18px">Every indicator is in the <a href="#lookup" style="color:#c6bfff">IOC lookup</a>, the scanner and the prompts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLEANUP WIZARD ============ -->
+<section id="infected">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker"><span class="icon">health_and_safety</span>If you're infected</span>
+      <h2>Clean up in the safe order</h2>
+      <p class="lede">Order matters: cut the malware off and stop it restarting before you delete anything. Tick steps as you go; progress is saved in this browser.</p>
+    </div>
+    <div class="progress"><div class="bar"><i id="wizBar"></i></div><b id="wizCount">0 / 10</b></div>
+    <ul class="check" id="wizList"></ul>
+    <button class="btn text sm" type="button" id="wizReset" style="margin-top:10px"><span class="icon">restart_alt</span>Reset cleanup steps</button>
+  </div>
+</section>
+
+<!-- ============ PREVENTION ============ -->
+<section class="band" id="prevent">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker"><span class="icon">verified</span>Stay clean</span>
+      <h2>Four habits that keep miners out</h2>
+    </div>
+    <div class="grid">
+      <article class="card elev reveal"><div class="shape-ico s-burst coral"><span class="icon">block</span></div><h3>Skip the cracks</h3><p>Use free, legit alternatives instead:</p>
+        <ul class="alt-list"><li><b>Photoshop</b> &rarr; Photopea, GIMP, Krita</li><li><b>Premiere</b> &rarr; DaVinci Resolve, CapCut</li><li><b>Lightroom</b> &rarr; darktable, RawTherapee</li><li><b>Office</b> &rarr; LibreOffice, Office on the web</li><li><b>Illustrator</b> &rarr; Inkscape, Figma</li></ul></article>
+      <article class="card elev reveal"><div class="shape-ico s-cookie"><span class="icon">policy</span></div><h3>Check Defender exclusions monthly</h3><p>Windows Security &rarr; Virus &amp; threat protection &rarr; Manage settings &rarr; Exclusions. Anything you didn't add, remove.</p></article>
+      <article class="card elev reveal"><div class="shape-ico s-pill amber"><span class="icon">terminal</span></div><h3>Never paste <code>irm | iex</code> from strangers</h3><p>"Activate Windows in one command" scripts run with your full permissions. If you didn't write it, read it first.</p></article>
+      <article class="card elev reveal"><div class="shape-ico s-flower mint"><span class="icon">update</span></div><h3>Keep everything updated</h3><p>Windows, Defender definitions, browser and BIOS. Updates close the holes loaders use.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="kicker"><span class="icon">help</span>FAQ</span>
+      <h2>Questions people ask</h2>
+    </div>
+    <div class="faq">
+      <details class="xp"><summary>Is the scanner safe? What exactly does it read?</summary><div class="xp-body"><p>It's read-only. It looks at running programs and their CPU/RAM use, scheduled tasks, startup entries, services and drivers, Defender's status and exclusions, network connections, the hosts file, and file names, sizes, signatures and the first few bytes of files in AppData, ProgramData and Temp. It never deletes, stops or changes anything, never runs the files it finds, and never connects to the internet. It writes two report files to your Desktop. Every line is on this page; read it before you run it.</p></div></details>
+      <details class="xp"><summary>Does anything get uploaded?</summary><div class="xp-body"><p>No. There's no server, no account, no analytics and no cookies. The quiz, checklist and IOC lookup all run in your browser, and your scan report is created and opened on your own PC. This site never sees it. Checklist ticks are saved only in your own browser's storage. The scanner also masks your username, PC name and email addresses in its report, so it's safe to share in the community.</p></div></details>
+      <details class="xp"><summary>Why not just trust my antivirus?</summary><div class="xp-body"><p>Use it! But miners often add Defender exclusions for themselves, hide inside genuine signed Windows programs, and pad files to hundreds of MB so scanners skip them. In the real case, Defender said "no threats" for two years. These checks look for the tricks, not just known files.</p></div></details>
+      <details class="xp"><summary>Does it work on Mac or Linux?</summary><div class="xp-body"><p>Not yet. Version 1 is Windows 10 and 11 only. The prompts may still help on other systems, but the commands and checks are written for Windows.</p></div></details>
+      <details class="xp"><summary>I got yellow. Should I panic?</summary><div class="xp-body"><p>No. Yellow means "have a look", not "infected". Developer tools add hosts-file lines, small tools are often unsigned, and many people have Defender exclusions for their project folders. Read each yellow item: if you recognise it, it's fine. Red items are the ones to act on.</p></div></details>
+      <details class="xp"><summary>Can Claude delete things without asking?</summary><div class="xp-body"><p>The agent prompt tells it to investigate read-only and to stop and ask before any change, one approved step at a time. Claude Code also asks your permission before running commands (depending on your settings), and anything needing admin shows a Windows UAC prompt that only you can approve. Read each step before you say yes.</p></div></details>
+      <details class="xp"><summary>Is this made by Microsoft, Anthropic or an antivirus company?</summary><div class="xp-body"><p>No. ismypchacked is an independent, community project by saintdannyyy. It isn't affiliated with or endorsed by Microsoft, Anthropic, OpenAI, Google or any security vendor.</p></div></details>
+      <details class="xp"><summary>Found a new miner or stealer? How do I add it?</summary><div class="xp-body"><p>Open an issue or pull request on the GitHub repo with the file names, paths, task names, domains and SHA-256 hashes (never the malware itself). New indicators go into <code>assets/iocs.json</code> and the scanner's list.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="band-dark cta" id="community">
+  <div class="wrap">
+    <h2>Check your PC now. It takes a minute.</h2>
+    <p class="lede" style="margin:0 auto">Then share your colour in the community: green, yellow or red. If it's red, we'll help you clean it up.</p>
+    <div class="hero-cta">
+      <a class="btn lg on-dark" href="#tools"><span class="icon">search</span>Check my PC</a>
+      <a class="btn lg on-dark-tonal" data-link="whatsapp" href="#community"><span class="icon">groups</span>Join the WhatsApp community</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top" aria-label="ismypchacked home"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 41 9.5v13c0 11-7.3 19.7-17 22.5C14.3 42.2 7 33.5 7 22.5v-13Z" fill="var(--primary)"/><circle cx="22.5" cy="22" r="7" fill="none" stroke="var(--on-primary)" stroke-width="3.4"/><path d="m27.6 27.2 5.6 5.6" stroke="var(--on-primary)" stroke-width="3.6" stroke-linecap="round"/></svg><span>ismypc<b>hacked</b></span></a>
+        <p style="margin-top:12px">Free tools to find hidden miners, stealers and loaders on Windows PCs. Built from a real infection by <b>@saintdannyyy</b>.</p>
+      </div>
+      <div><h4>Tools</h4><ul><li><a href="#quiz">Risk check</a></li><li><a href="#tools">Agent, scanner, checklist</a></li><li><a href="#report">Your report</a></li><li><a href="#builder">Prompt builder</a></li><li><a href="#lookup">IOC lookup</a></li><li><a href="#infected">Cleanup guide</a></li></ul></div>
+      <div><h4>Connect</h4><ul><li><a data-link="whatsapp" href="#community">WhatsApp community</a></li><li><a data-link="social" href="#">@saintdannyyy</a></li><li><a data-link="github" href="#">GitHub repo</a></li><li><a href="scan/scan.ps1">scan.ps1</a></li></ul></div>
+    </div>
+    <div class="legal">
+      <span>Educational tool. Not a replacement for antivirus. Use at your own risk. MIT License.</span>
+      <span><span class="icon" style="font-size:16px;vertical-align:-3px">lock</span> No cookies, no tracking, no uploads.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="fab" id="fab" type="button" aria-label="Back to top"><span class="icon">arrow_upward</span></button>
+<div class="snackbar" id="snack" role="status" aria-live="polite"><span class="icon">check_circle</span><span id="snackText"></span></div>
+
+<script src="assets/prompts.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
