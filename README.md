@@ -34,7 +34,7 @@ scan/scan.ps1.sha256  its published hash
 ## Before you deploy
 
 1. Open `assets/app.js` and fill in the `CONFIG` block at the top: your WhatsApp community link, socials, GitHub repo URL, and the video embed URL once the video is live.
-2. If your domain isn't `ismypchacked.com`, change the `canonical`, `og:url` and `og:image` URLs in `index.html`. WhatsApp and X need an absolute URL for the preview image.
+2. The site lives at https://ismypchacked.netlify.app/. If that ever changes, update the `canonical`, `og:url`, `og:image` and `twitter:image` URLs in `index.html` and `siteUrl` in `assets/app.js`. WhatsApp and X need an absolute URL for the preview image.
 3. If the repo URL differs from `github.com/saintdannyyy/ismypchacked`, update line 3 of `scan/scan.ps1`, then **regenerate the hash** (see below).
 
 ## Deploy (all free, no build step)

@@ -2,7 +2,7 @@
 {
   /* ====== Fill these in before you deploy ====== */
   const CONFIG = {
-    siteUrl: 'https://ismypchacked.com/',
+    siteUrl: 'https://ismypchacked.netlify.app/',
     whatsapp: 'https://whatsapp.com/channel/0029VaCyo55FCCoMDq3Ae33L',
     social: 'https://www.tiktok.com/@saintdannyyy',
     github: 'https://github.com/saintdannyyy/ismypchacked',
