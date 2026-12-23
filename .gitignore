@@ -1,0 +1,9 @@
+# Local tooling
+.claude/
+
+# Personal working files from the original investigation (not part of the site)
+contain-malware.ps1
+pc-scan/
+
+# Scanner output, if you run it with -OutDir pointing here
+ismypchacked-report.*

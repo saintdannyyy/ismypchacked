@@ -1,0 +1,3 @@
+# Keep the scanner byte-for-byte identical so its published SHA-256 stays valid
+scan/scan.ps1 -text
+scan/scan.ps1.sha256 -text
